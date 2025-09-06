@@ -132,3 +132,5 @@ man sleep
 ./countdown.sh 10 sleep 3s
 ./countdown.sh 10 sleep 3
 sleep 3
+man sleep
+./countdown.sh 10 sleep 1
