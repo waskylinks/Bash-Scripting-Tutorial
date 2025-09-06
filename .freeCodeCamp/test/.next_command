@@ -70,3 +70,4 @@ echo man
 man --help
 clear
 man echo
+man echo
