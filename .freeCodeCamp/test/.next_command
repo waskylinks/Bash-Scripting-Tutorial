@@ -235,3 +235,5 @@ echo $VAR
 [[ VAR == "hello worl" ]]
 [[ VAR == "hello world" ]]
 [[ $VAR == "hello world" ]]
+[[ $VAR == \?$ ]]
+[[ $VAR =~ \?$ ]]
