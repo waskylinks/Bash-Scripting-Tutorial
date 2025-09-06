@@ -77,3 +77,5 @@ man echo
 ./questionnaire.sh
 touch countdown.sh
 chmod +x countdown.sh
+./counter.sh
+./countdown.sh
