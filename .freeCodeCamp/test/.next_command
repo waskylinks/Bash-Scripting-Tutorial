@@ -139,3 +139,5 @@ man sleep
 ./countdown.sh 1
 help while
 ./countdown.sh 5
+./countdown.sh 50
+touch bingo.sh
