@@ -248,3 +248,4 @@ chmod +x five.sh
 clear
 ./five.sh
 clear
+./five.sh
