@@ -198,3 +198,8 @@ echo ${ARR[1]}
 echo $@
 echo $*
 echo ${ARR[@]}
+declare -p
+clear
+declare -p
+clear
+declare -p ARR
