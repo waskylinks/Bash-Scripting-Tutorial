@@ -66,3 +66,7 @@ ls --color=auto -l
 ./questionnaire.sh
 --help echo
 echo --help
+echo man
+man --help
+clear
+man echo
