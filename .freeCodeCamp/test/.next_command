@@ -115,3 +115,4 @@ help test
 [[ -a countdown.sh ]]
 help test
 [[ -x countdown.sh ]]
+help [[
