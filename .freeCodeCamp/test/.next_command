@@ -107,3 +107,4 @@ echo $?
 [[ -n bad_command ]]
 [[ 10 -eq 5 ]]
 bad_command
+ls --color=auto
