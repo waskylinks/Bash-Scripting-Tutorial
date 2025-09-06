@@ -71,3 +71,4 @@ man --help
 clear
 man echo
 man echo
+./questionnaire.sh
