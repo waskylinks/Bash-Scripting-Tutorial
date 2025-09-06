@@ -203,3 +203,7 @@ clear
 declare -p
 clear
 declare -p ARR
+echo $RESPONSES[5]
+echo ${RESPONSES[5]}
+echo ${RESPONSES[5]}
+./fortune.sh echo ${RESPONSES[5]}
