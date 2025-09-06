@@ -211,3 +211,4 @@ echo ${RESPONSES[5]}
 help
 map function
 help function
+./fortune.sh
